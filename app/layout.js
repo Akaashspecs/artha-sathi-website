@@ -15,9 +15,9 @@ export const metadata = {
 
   icons: {
     icon: [
-      { url: "/favv.ico" },
-      { url: "/Artha-Sathi-Logo.png", type: "image/png", sizes: "32x32" },
-      { url: "/Artha-Sathi-Logo.png", type: "image/png", sizes: "192x192" },
+      { url: "/company-logo.ico" },
+      { url: "/company-logo.png", type: "image/png", sizes: "32x32" },
+      { url: "/company-logo.png", type: "image/png", sizes: "192x192" },
     ],
     apple: [
       { url: "/Artha-Sathi-Logo.png", sizes: "180x180", type: "image/png" },

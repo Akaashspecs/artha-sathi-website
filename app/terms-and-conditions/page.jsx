@@ -20,7 +20,7 @@ const TermsAndConditions = ({ setPrivacyPageOpen }) => {
     {
       id: 3,
       heading: "Services Offered",
-      desc: "Artha Sathi Money offers the following services through backed models:",
+      desc: "Artha Sathi  offers the following services through backed models:",
       desc2:
         "Credit Card, Instant Loan, Personal Loan, Business Loan, Home Loan, Loan Against Property, Education Loan, Auto Loan, Savining Accounts, Demat Accounts, Micro Loan, Group Loan, Private Funding and more.",
       note: "Loan amounts, interest rates, tenure, and repayment terms are based on internal credit assessment and risk profiling.",
@@ -108,7 +108,7 @@ const TermsAndConditions = ({ setPrivacyPageOpen }) => {
         </div>
 
         <div className="text-[14px] text-gray-700 mt-4">
-          Welcome to LArtha Sathi, By accessing or using our services, you agree
+          Welcome to Artha Sathi, By accessing or using our services, you agree
           to the following Terms & Conditions. Please read them carefully before
           proceeding.
         </div>
